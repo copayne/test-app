@@ -1,0 +1,19 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "dsznajder.es7-react-js-snippets",
+    "formulahendry.auto-rename-tag",
+    "christian-kohler.path-intellisense",
+    "wix.vscode-import-cost",
+    "eamodio.gitlens",
+    "usernamehw.errorlens",
+    "wallabyjs.console-ninja",
+    "rangav.vscode-thunder-client",
+    "bradlc.vscode-tailwindcss",
+    "naumovs.color-highlight",
+    "yoavbls.pretty-ts-errors",
+    "streetsidesoftware.code-spell-checker",
+    "ms-vscode.vscode-typescript-next"
+  ]
+}
